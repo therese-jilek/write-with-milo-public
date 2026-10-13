@@ -278,9 +278,12 @@ textarea:focus-visible {
   margin: 4px 0 0;
 }
 
-.public-section-heading h1,
-.public-review-card h1 {
+.public-section-heading h1 {
   font-size: 32px;
+}
+
+.public-review-card h1 {
+  font-size: 26px;
 }
 
 .public-status {
@@ -385,7 +388,7 @@ textarea:focus-visible {
   cursor: pointer;
   display: inline-flex;
   font: inherit;
-  font-size: 18px;
+  font-size: 15px;
   font-weight: 700;
   gap: 8px;
   min-height: 44px;
@@ -430,7 +433,7 @@ textarea:focus-visible {
 }
 
 .public-assignment-row p {
-  font-size: 20px;
+  font-size: 16px;
   margin: 4px 0 0;
 }
 
@@ -463,7 +466,7 @@ textarea:focus-visible {
 }
 
 .public-writing-heading h1 {
-  font-size: 44px;
+  font-size: 26px;
 }
 
 .public-writing-heading > span {
@@ -489,8 +492,8 @@ textarea:focus-visible {
   border-radius: var(--radius-md);
   color: #0b0a32;
   font: inherit;
-  font-size: 21px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.5;
   margin-top: 18px;
   min-height: 340px;
   padding: 18px;
@@ -521,7 +524,7 @@ textarea:focus-visible {
 }
 
 .public-support-heading h2 {
-  font-size: 30px;
+  font-size: 20px;
   margin: 0;
 }
 
@@ -557,13 +560,13 @@ textarea:focus-visible {
 
 .public-support-list strong {
   color: #4e2aa2;
-  font-size: 19px;
+  font-size: 16px;
 }
 
 .public-support-list span,
 .public-support-demo p {
   color: #625d6b;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.45;
 }
 
@@ -605,7 +608,7 @@ textarea:focus-visible {
 
 .public-starter-card p {
   color: #0b0a32;
-  font-size: 19px;
+  font-size: 16px;
   font-weight: 700;
   margin: 0;
 }
@@ -636,7 +639,7 @@ textarea:focus-visible {
 }
 
 .public-progress h3 {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 .public-progress-track {
@@ -675,7 +678,7 @@ textarea:focus-visible {
 
 .public-review-writing {
   display: grid;
-  font-size: 20px;
+  font-size: 16px;
   gap: 16px;
   line-height: 1.65;
   margin-top: 22px;
@@ -689,7 +692,7 @@ textarea:focus-visible {
 
 .public-empty-state {
   color: #625d6b;
-  font-size: 18px;
+  font-size: 16px;
   margin-top: 22px;
 }
 
@@ -767,11 +770,11 @@ textarea:focus-visible {
   }
 
   .public-writing-heading h1 {
-    font-size: 36px;
+    font-size: 26px;
   }
 
   .public-writing-card > textarea {
-    font-size: 19px;
+    font-size: 16px;
     min-height: 280px;
   }
 }
