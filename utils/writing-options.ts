@@ -12,8 +12,8 @@ export const WRITING_STRUCTURE_OPTIONS_BY_TYPE: Record<
   { value: string; label: string }[]
 > = {
   narrative: [
-    { value: "narrative_short", label: "Short story" },
-    { value: "narrative_long", label: "Longer story" }
+    { value: "narrative_short", label: "Narrative Short" },
+    { value: "narrative_long", label: "Narrative Long" }
   ],
   informational: [
     { value: "informative_one_paragraph", label: "Informative 1 Paragraph" },
@@ -53,8 +53,8 @@ export function writingStructureLabel(value: string) {
     }
   }
 
-  if (value === "short_story") return "Short story";
-  if (value === "long_story") return "Longer story";
+  if (value === "short_story") return "Narrative Short";
+  if (value === "long_story") return "Narrative Long";
   if (value === "one_paragraph") return "1 Paragraph";
   if (value === "five_paragraph") return "5 Paragraph";
   if (value === "general") return "Open Writing";

@@ -1,14 +1,50 @@
 .DS_Store
+
+# Local environment and credentials
 .env
 .env.*
 !.env.example
+.npmrc
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies and generated build output
 .next/
 node_modules/
+build/
+coverage/
+dist/
+out/
+.turbo/
 *.log
 *.tmp
 *.bak
 *.tsbuildinfo
 .vercel/
+
+# Database exports and backups
+*.backup
+*.db
+*.db-*
+*.dump
+*.sqlite
+*.sqlite3
+*.sql.gz
+backups/
+exports/
+private-exports/
+
+# Private agent workspaces and instructions
+.agents/
+.claude/
+.codex/
+AGENTS.md
+CLAUDE.md
+
+# Private operational output
 artifacts/
 output/
 tmp/
