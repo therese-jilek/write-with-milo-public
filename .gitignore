@@ -4,8 +4,16 @@
 .env
 .env.*
 !.env.example
+.envrc
+.envrc.*
+.dev.vars
+.dev.vars.*
 .npmrc
 .netrc
+.pypirc
+.aws/
+.ssh/
+.docker/
 *.key
 *.pem
 *.p12
@@ -32,10 +40,17 @@ out/
 *.dump
 *.sqlite
 *.sqlite3
+*.sql
 *.sql.gz
+*.har
+*.zip
+*.tar
+*.tar.gz
+*.tgz
 backups/
 exports/
 private-exports/
+/archives/
 
 # Private agent workspaces and instructions
 .agents/
@@ -49,3 +64,6 @@ artifacts/
 output/
 tmp/
 review-artifacts/
+/private-notes/
+/review-screenshots/
+/screenshots/

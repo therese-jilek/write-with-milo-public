@@ -15,7 +15,7 @@ import { writingSectionsForStructure } from "../utils/writing-sections";
 
 type PublicView = "teacher" | "student";
 type WritingPhase = "outline" | "draft" | "review";
-type SupportTool = "default" | "ideas" | "starter" | "picture";
+type SupportTool = "default" | "ideas" | "starter";
 
 const DEFAULT_PROMPT = "Explain something you know well and why it matters.";
 const PUBLIC_SENTENCE_STARTER = "One reason is";
@@ -267,13 +267,10 @@ export function PublicMiloWorkspace() {
                             <strong>Sentence starter</strong><span>Start a sentence</span>
                           </button>
                         ) : null}
-                        <button onClick={() => setSupportTool("picture")} type="button">
-                          <strong>Create a picture</strong><span>Use a visual as a writing reference.</span>
-                        </button>
                       </div>
                     ) : (
                       <div className={`public-support-demo${supportTool === "starter" ? " is-sentence-starter" : ""}`}>
-                        <h3>{supportTool === "ideas" ? "Find an idea" : supportTool === "starter" ? "Sentence starter" : "Create a picture"}</h3>
+                        <h3>{supportTool === "starter" ? "Sentence starter" : "Find an idea"}</h3>
                         {supportTool === "starter" ? (
                           <>
                             <div className="public-starter-card">
@@ -290,11 +287,7 @@ export function PublicMiloWorkspace() {
                             ) : null}
                           </>
                         ) : (
-                          <p>
-                            {supportTool === "ideas"
-                              ? "This public view shows the interaction shell without Milo's private question library."
-                              : "Provider requests and safety controls are intentionally not included in this public repository."}
-                          </p>
+                          <p>This public view shows the interaction shell without Milo's private question library.</p>
                         )}
                       </div>
                     )}
